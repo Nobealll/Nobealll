@@ -48,7 +48,6 @@ I enjoy turning ideas into practical solutions through code, experimenting with 
 <p>
   <img src="https://img.shields.io/badge/Internet%20of%20Things-IoT-555555?style=flat-square&logo=espressif&logoColor=white"/>
   <img src="https://img.shields.io/badge/ESP32-Microcontroller-555555?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Backend-Development-555555?style=flat-square"/>
 </p>
 
 ---
