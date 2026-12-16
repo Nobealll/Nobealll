@@ -1,210 +1,78 @@
-\<!--
-&#x20; NABIL ASYKAROE | GITHUB PROFILE README
-&#x20; Theme: Lazy Coder Cat 🐱
-&#x20; Replace YOUR_GITHUB_USERNAME with your actual GitHub username.
-\-->
+[README.md](https://github.com/user-attachments/files/36412097/README.md)
+# Hi, I'm Nabil Asykaroe 👋
 
-\<div align="center">
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=8B9BB4&center=true&vCenter=true&width=600&lines=Informatics+Student;Web+Development+Enthusiast;Python+%26+Laravel+Developer;Exploring+the+World+of+IoT" alt="Typing SVG" />
+</p>
 
-\<img src="[https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif](https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif)" width="180" alt="Cat coding"/>
-
-# Hey, I'm Nabil! 🐱
-
-### `A human who codes, a cat who judges.`
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Informatics+Student+%F0%9F%8E%93;Web+Developer+in+Progress+%F0%9F%92%BB;Python+%26+Laravel+Enthusiast+%F0%9F%90%8D;IoT+Explorer+%E2%9A%A1;Professional+Bug+Creator+%F0%9F%90%9B](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=16\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=500\&lines=Informatics+Student+%F0%9F%8E%93;Web+Developer+in+Progress+%F0%9F%92%BB;Python+%26+Laravel+Enthusiast+%F0%9F%90%8D;IoT+Explorer+%E2%9A%A1;Professional+Bug+Creator+%F0%9F%90%9B)" alt="Typing SVG"/>
-
-\<br/>
-
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=A78BFA&label=CAT+VISITORS](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=A78BFA\&label=CAT+VISITORS)" alt="Profile views"/>
-\<img src="[https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square&color=A78BFA&label=Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=flat-square\&color=A78BFA\&label=Followers)" alt="Followers"/>
-
-\</div>
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=8B9BB4&label=PROFILE+VIEWS" alt="Profile Views"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Continuous%20Learning-8B9BB4?style=flat-square" alt="Focus"/>
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Learning-8B9BB4?style=flat-square" alt="Status"/>
+</p>
 
 ---
 
-## 🐾 About Me
+### About Me
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Nabil Asykaroe"
-        self.role = "Informatics Student"
-        self.language = ["Python", "PHP", "JavaScript"]
-        self.frameworks = ["Laravel", "Bootstrap"]
-        self.interests = [
-            "Web Development",
-            "Internet of Things",
-            "ESP32",
-            "Software Engineering"
-        ]
-        self.current_status = "Debugging... probably"
+I'm **Nabil Asykaroe**, an Informatics student passionate about technology, software development, and exploring how things work behind the scenes.
 
-    def say_hi(self):
-        print("Thanks for visiting my profile!")
-        print("Have a purr-fect day! 🐱")
+I enjoy turning ideas into practical solutions through code, experimenting with new technologies, and continuously improving my development skills.
 
+- 🎓 Studying Informatics.
+- 💻 Interested in Web Development and Software Engineering.
+- 🐍 Exploring Python and Laravel.
+- ⚡ Experimenting with IoT and ESP32.
+- 🔍 Always curious about new technologies.
+- 🎯 Learning, building, and improving every day.
 
-me = Developer()
-me.say_hi()
-```
+> "Great things are built one line of code at a time."
 
-- 🎓 Informatics student who loves exploring technology.
-- 💻 Building websites and experimenting with software.
-- 🐍 Learning Python and improving my programming skills.
-- ⚡ Exploring IoT projects with ESP32 and microcontrollers.
-- 🔍 Curious about how things work behind the scenes.
-- 🐱 Cat enthusiast. Debugging assistant not included.
+### Tech Stack
 
-**My philosophy:** Learn something new, build something useful, and never trust code that works on the first try.
+**Languages & Frameworks**
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=python,php,laravel,html,css,js,bootstrap&theme=light" alt="Languages and Frameworks"/>
+</p>
 
-## 🛠️ My Tech Arsenal
+**Tools & Technologies**
 
-*Tools I use to turn coffee into code.*
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,arduino,linux,postman&theme=light" alt="Tools and Technologies"/>
+</p>
 
-\<div align="center">
+**Currently Exploring**
 
-### Languages
-
-\<img src="[https://skillicons.dev/icons?i=python,php,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,php,js,html,css\&theme=dark)" alt="Languages"/>
-
-### Frameworks & Database
-
-\<img src="[https://skillicons.dev/icons?i=laravel,bootstrap,mysql&theme=dark](https://skillicons.dev/icons?i=laravel,bootstrap,mysql\&theme=dark)" alt="Frameworks"/>
-
-### Tools & Development
-
-\<img src="[https://skillicons.dev/icons?i=vscode,git,github,arduino,linux,postman&theme=dark](https://skillicons.dev/icons?i=vscode,git,github,arduino,linux,postman\&theme=dark)" alt="Tools"/>
-
-\</div>
-
-### ⚡ Special Interests
-
-| Field              | Current activity                      |
-| :----------------- | :------------------------------------ |
-| 🌐 Web Development | Building websites and backend systems |
-| 🐍 Python          | Learning and experimenting            |
-| ⚡ IoT & ESP32      | Making hardware do interesting things |
-| 🗄️ Database       | Managing data without losing my mind  |
-| 🧠 Informatics     | Learning how everything connects      |
+<p>
+  <img src="https://img.shields.io/badge/Internet%20of%20Things-IoT-555555?style=flat-square&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-Microcontroller-555555?style=flat-square&logo=espressif&logoColor=white"/>
+</p>
 
 ---
 
-## 🐈 Developer Status
+### Let's Connect
 
-*An accurate representation of my daily programming life.*
+I'm always open to learning, sharing ideas, and connecting with fellow developers.
 
-```text
-┌─────────────────────────────────────┐
-│       NABIL'S DEVELOPER STATUS      │
-├─────────────────────────────────────┤
-│                                     │
-│  Coding       ███████░░░  70%       │
-│  Debugging    █████████░  90%       │
-│  Googling     ██████████ 100%       │
-│  Sleeping     ██░░░░░░░░  20%       │
-│  Understanding│███░░░░░░░  30%      │
-│                                     │
-│  Current task: Fixing one more bug  │
-│  Current mood: Need more coffee ☕  │
-│                                     │
-└─────────────────────────────────────┘
-```
-
-\<details>
-\<summary>🐱 Click here to see my current developer mood\</summary>
-
-```text
-     /\_/\
-    ( o.o )   "It works?"
-     > ^ <
-    
-    Status: Probably fine.
-    Error: Unknown.
-    Solution: Don't touch it.
-```
-
-\</details>
+<p align="center">
+  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-## 📊 GitHub Statistics
-
-*Numbers don't lie. Unless the API is down.*
-
-\<div align="center">
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&rank_icon=github&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=A78BFA\&text_color=C9D1D9\&rank_icon=github\&include_all_commits=true)" alt="GitHub Stats"/>
-
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" alt="Top Languages"/>
-
-\<br/>\<br/>
-
-\<img width="65%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=transparent&hide_border=true&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=777777](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=transparent\&hide_border=true\&ring=A78BFA\&fire=A78BFA\&currStreakLabel=A78BFA\&sideLabels=C9D1D9\&dates=777777)" alt="GitHub Streak"/>
-
-\</div>
-
----
-
-## 📈 Contribution Graph
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=A78BFA&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME\&bg_color=0D1117\&color=C9D1D9\&line=A78BFA\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" alt="Contribution Graph"/>
-
-\</div>
-
----
-
-## 💬 Random Programmer Wisdom
-
-\<div align="center">
-
-### 🐛 Today's Developer Quotes
-
-> "There are only two hard things in Computer Science: cache invalidation and naming things."
-
-> "It works on my machine."
-> — Every developer, eventually.
-
-> "First, solve the problem. Then, write the code."
-
-\</div>
-
-### 🐱 My debugging strategy
-
-1. Write code.
-2. Get an error.
-3. Stare at the screen.
-4. Search Google.
-5. Find a Stack Overflow answer from 2014.
-6. Fix one thing.
-7. Break three other things.
-8. Repeat until it works.
-9. Never ask why it works.
-
----
-
-## 🌐 Let's Connect!
-
-*I'm always happy to meet fellow developers, exchange ideas, and collaborate on interesting projects.*
-
-\<div align="center">
-
-\<a href="[https://github.com/YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a>
-
-\<a href="mailto\:YOUR_EMAIL\@example.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a>
-
-\<br/>\<br/>
-
-### Thanks for visiting! 🐾
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=450&lines=Keep+coding.;Keep+learning.;Stay+curious.;And+don](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=14\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=450\&lines=Keep+coding.;Keep+learning.;Stay+curious.;And+don)'t+forget+to+feed+your+cat+%F0%9F%90%B1" alt="Footer typing"/>
-
-**`Made with ☕, curiosity, and a little bit of chaos.`**
-
-\</div>
+<p align="center">
+  <i>Building things, breaking things, and learning along the way.</i>
+  <br/>
+  <b>Thanks for visiting my profile! ✨</b>
+</p>
