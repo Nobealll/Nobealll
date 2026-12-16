@@ -32,17 +32,16 @@
   <img src="https://skillicons.dev/icons?i=python,php,laravel,html,css,js,bootstrap&theme=light" alt="Languages and Frameworks"/>
 </p>
 
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,php,js,html,css,laravel,bootstrap,nodejs,express,fastapi&theme=light" alt="Languages and Frameworks"/>
+</p>
+
 **Tools & Technologies**
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,postgres,arduino,linux,postman&theme=light" alt="Tools and Technologies"/>
-</p>
-
-**Currently Exploring**
-
-<p>
-  <img src="https://img.shields.io/badge/Internet%20of%20Things-IoT-555555?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ESP32-Microcontroller-555555?style=flat-square&logo=espressif&logoColor=white"/>
 </p>
 
 ---
