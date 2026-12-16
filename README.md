@@ -35,7 +35,6 @@
 **Tools & Technologies**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,arduino,linux,postman&theme=light" alt="Tools and Technologies"/>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,postgres,arduino,linux,postman&theme=light" alt="Tools and Technologies"/>
 </p>
 
