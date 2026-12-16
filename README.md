@@ -16,19 +16,13 @@
 ---
 
 ### About Me
-
-I'm **Nabil Asykaroe**, an Informatics student passionate about technology, software development, and exploring how things work behind the scenes.
-
-I enjoy turning ideas into practical solutions through code, experimenting with new technologies, and continuously improving my development skills.
-
 - 🎓 Studying Informatics.
 - 💻 Interested in Web Development and Software Engineering.
-- 🐍 Exploring Python and Laravel.
 - ⚡ Experimenting with IoT and ESP32.
 - 🔍 Always curious about new technologies.
-- 🎯 Learning, building, and improving every day.
+- 🎯 Learning everithing.
 
-> "Great things are built one line of code at a time."
+> "Infokan Gacoan"
 
 ### Tech Stack
 
