@@ -36,6 +36,7 @@
 
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,arduino,linux,postman&theme=light" alt="Tools and Technologies"/>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,mysql,postgres,arduino,linux,postman&theme=light" alt="Tools and Technologies"/>
 </p>
 
 **Currently Exploring**
@@ -58,7 +59,7 @@ I'm always open to learning, sharing ideas, and connecting with fellow developer
   <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
+  <a href="mailto:asykaroe12@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
