@@ -53,27 +53,6 @@ I enjoy turning ideas into practical solutions through code, experimenting with 
 
 ---
 
-### GitHub Statistics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&title_color=555555&icon_color=8B9BB4&text_color=777777&bg_color=FFFFFF&include_all_commits=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&title_color=555555&text_color=777777&bg_color=FFFFFF" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFFFFF&ring=8B9BB4&fire=8B9BB4&currStreakLabel=555555&sideLabels=777777&dates=999999&currStreakNum=555555&sideNums=555555" alt="GitHub Streak"/>
-</p>
-
----
-
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=ffffff&color=555555&line=8B9BB4&point=555555&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
-</p>
-
----
-
 ### Let's Connect
 
 I'm always open to learning, sharing ideas, and connecting with fellow developers.
