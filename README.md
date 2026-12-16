@@ -29,12 +29,6 @@
 **Languages & Frameworks**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,php,laravel,html,css,js,bootstrap&theme=light" alt="Languages and Frameworks"/>
-</p>
-
-**Languages & Frameworks**
-
-<p>
   <img src="https://skillicons.dev/icons?i=python,php,js,html,css,laravel,bootstrap,nodejs,express,fastapi&theme=light" alt="Languages and Frameworks"/>
 </p>
 
